@@ -66,3 +66,12 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+.vs
+Binaries
+Intermediate
+Beej's Guide to Network Programming.pdf
+HttpClient.vcxproj
+Http.slnx
+HttpClient.vcxproj.user
+HttpServer.vcxproj
+HttpServer.vcxproj.user
